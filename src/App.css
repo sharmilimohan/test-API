@@ -1,38 +1,125 @@
-.App {
-  text-align: center;
+.card-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 250px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+}
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 250px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  border-radius: 10px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  background-color: #fff;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+  border-color: #2874f0;
 }
 
-.App-header {
-  background-color: #282c34;
+.card-img img {
+  width: 100%;
+  height: auto;
+}
+
+.card-title p {
+  font-weight: bold;
+}
+
+.card-price-cart {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.startbtn {
+  background-color: #0fa3cd; 
+  color: white;
+  padding: 10px 10px; 
+  border: none; 
+  border-radius: 5px;
+  font-size: 15px; 
+  cursor: pointer;
+  transition: background-color 0.3s ease; 
+}
+
+.startbtn:hover {
+  background-color: #5298c7; 
+}
+
+
+
+.edit-product-wrapper {
   min-height: 100vh;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+
+.edit-product-card {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+  gap: 15px;
+}
+
+.edit-product-card h2 {
+  margin: 0 0 5px 0;
+  font-size: 1.4rem;
+  text-align: center;
+  color: #333;
+}
+
+
+.form-control {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 0.95rem;
+  outline: none;
+  transition: 0.2s;
+}
+
+.form-control:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99,102,241,0.15);
+}
+
+.textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+
+.btn-save {
+  padding: 10px 15px;
+  border: none;
+  background: #6366f1;
   color: white;
+  font-size: 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
 }
 
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.btn-save:hover {
+  background: #4f46e5;
 }
